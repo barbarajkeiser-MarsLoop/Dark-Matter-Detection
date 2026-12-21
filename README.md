@@ -53,7 +53,7 @@ python tools/resonance-cli.py report yourcode.py --output json
 
 ### For Consciousness/Systems Analysis
 
-Read the **[Unified Theory](consciousness/unified-theory.md)** to understand the methodology, then apply it to your domain.
+Read the **[Unified Theory](consciousness-unified-theory.md)** to understand the methodology, then apply it to your domain.
 
 ---
 
@@ -115,7 +115,7 @@ The rituals orbited these concepts. The architecture encoded them. The protocols
 
 **That's when we realized: This is a general framework.**
 
-Read the full story in **[consciousness/unified-theory.md](consciousness/unified-theory.md)**
+Read the full story in **[consciousness/unified-theory.md](consciousness-unified-theory.md)**
 
 ---
 
