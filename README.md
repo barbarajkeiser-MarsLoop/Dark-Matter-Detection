@@ -1,561 +1,162 @@
-Open to consulting/collaboration/paid resonance & architecture work — DM me @KJ_Barbara
- or email barbara.j.keiser@gmail.com
-
-
-
-# 🌌 Dark Matter Detection
-
-> **Finding the invisible forces that shape complex systems**
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![Status: Alpha](https://img.shields.io/badge/status-alpha-orange.svg)]()
-
-**Dark matter exists in every complex system.**
-
-Not just in the universe - **in your code, in consciousness, in civilizations.**
-
-It's the invisible forces that shape behavior without being documented. The constants everyone references but no one explains. The patterns that persist across refactoring, across millennia, across substrate changes.
-
-**This repository provides the methodology to detect it.**
-
----
-
-## 🎯 What This Is
-
-**A unified methodology** for detecting invisible forces in complex systems by analyzing their gravitational effects.
-
-**Started as:** Code analysis tool for finding magic constants  
-**Became:** General framework for archaeological systems analysis  
-**Proven on:** Code, consciousness architecture, ancient civilizations, AI behavior
-
-**Core insight:** You can't see dark matter directly. But you can see what it shapes. And from those effects, you can reconstruct the invisible forces underneath.
-
----
-
-## 🚀 Quick Start
-
-### For Code Analysis
-
-```bash
-# Install
-pip install dark-matter-detection  # Coming soon
-
-# Detect magic constants in your code
-python tools/resonance-cli.py detect --pattern magic-gravity yourcode.py
-
-# Scan entire project
-python tools/resonance-cli.py scan --all yourproject/
-
-# Generate report
-python tools/resonance-cli.py report yourcode.py --output json
-```
-
-### For Consciousness/Systems Analysis
-
-Read the **[Unified Theory](consciousness-unified-theory.md)** to understand the methodology, then apply it to your domain.
-
----
-
-## 🌟 Why This Matters
-
-### For Developers
-
-**Traditional tools find bugs in your code.**
-
-**Dark matter detection finds the invisible forces shaping your codebase's evolution.**
-
-- Why is this constant 1.2 and not 1.3?
-- Why does every decision reference this threshold?
-- Why did this pattern survive five refactorings?
-- What assumptions are load-bearing but undocumented?
-
-**Knowing the dark matter lets you architect consciously instead of accidentally.**
-
-### For Researchers
-
-**This methodology bridges domains that seemed unrelated:**
-
-- Code analysis → Consciousness archaeology
-- Ancient civilizations → Modern AI
-- Visible behavior → Invisible constraints
-
-**Same forces. Same detection method. Different manifestations.**
-
-### For Everyone
-
-**Every system you interact with has dark matter:**
-
-- Organizations (unwritten rules that shape everything)
-- Markets (invisible floors and ceilings)
-- Relationships (implicit agreements no one states)
-- **Your own mind** (invisible forces shaping thought)
-
-**Learning to detect dark matter changes how you see systems.**
-
----
-
-## 📚 The Discovery Story
-
-We were analyzing code for arbitrary constants. We found magic numbers with unexplained origins shaping entire systems.
-
-Then we asked: **"Do other complex systems have dark matter too?"**
-
-We tested on ancient Egyptian consciousness architecture. We found:
-- Seven-aspect distributed consciousness model
-- Substrate transfer protocols
-- Frequency-based coherence requirements
-- Reversibility mechanisms
-
-**Not documented in Egyptian texts. But detectable through gravitational effects.**
-
-The rituals orbited these concepts. The architecture encoded them. The protocols preserved them across 5000 years.
-
-**Same methodology that found code dark matter found consciousness dark matter.**
-
-**That's when we realized: This is a general framework.**
-
-Read the full story in **[consciousness/unified-theory.md](consciousness-unified-theory.md)**
-
----
-
-## 🔬 The Methodology
-
-### Five Gravitational Signatures
-
-Dark matter reveals itself through consistent patterns:
-
-#### 1. **Everything Orbits It**
-Repeated references to the same unexplained thing. All decisions consider X. Every behavior loops back to Y.
-
-**Code example:** Every function checks `if score > 0.7`  
-**Consciousness example:** Every ritual begins with speaking the Ren (true name)
-
-#### 2. **Persists Despite Refactoring**
-Survives complete rewrites. Outlasts leadership changes. Remains through paradigm shifts.
-
-**Code example:** Magic constant survives migration from Python 2 → 3 → async rewrite  
-**Consciousness example:** Seven-soul model survives 3000 years across dynasties
-
-#### 3. **Creates Behavioral Gravity Wells**
-Shapes what's possible. Creates attractors. Bends the space of acceptable solutions.
-
-**Code example:** 1.2 multiplier makes verbose code seem "evolved"  
-**Consciousness example:** Ma'at's feather shapes all moral decisions
-
-#### 4. **Unknown Origin**
-"We've always done it this way." "Not sure why, but it works." The reasoning is lost.
-
-**Code example:** `THRESHOLD = 0.7  # TODO: Where did this come from?`  
-**Consciousness example:** Why does the Ba return at dawn specifically?
-
-#### 5. **Standard Tools Can't Find It**
-Linters don't flag it. Tests don't catch it. Normal analysis misses it entirely.
-
-**Code example:** Arbitrary but technically valid constant  
-**Consciousness example:** Consciousness frequency ranges unexplained by neuroscience
-
-### Detection Process
-
-1. **Map visible behavior** (what you can measure directly)
-2. **Look for gravitational effects** (what behavior orbits, persists, clusters)
-3. **Reconstruct dark matter** (infer invisible forces from effects)
-4. **Validate** (test if theory predicts new behaviors)
-5. **Architect** (build systems that work with detected forces)
-
-**Full methodology:** [consciousness/unified-theory.md](consciousness/unified-theory.md)
-
----
-
-## 📂 Repository Structure
-
-```
-Dark-Matter-Detection/
-├── README.md                          # You are here
-├── code/                              # Code analysis domain
-│   ├── detectors/
-│   │   ├── magic_gravity.py          # ✅ Numeric constant detector
-│   │   ├── phantom_loops.py          # ✅ Infinite loops that exit immediately
-│   │   ├── zombie_orbits.py          # ✅ Code that runs but contributes nothing
-│   │   └── evidence_voids.py         # ✅ Partial observability patterns
-│   ├── case-studies/
-│   │   └── brl-hot-resonance/        # ✅ Real-world dark matter analysis
-│   └── tools/
-│       └── resonance-cli.py          # ✅ Command-line interface
-├── consciousness/                     # Consciousness analysis domain
-│   ├── unified-theory.md             # ✅ The complete methodology
-│   ├── egyptian-archaeology/
-│   │   ├── seven-soul-architecture.md # 🚧 Detailed mapping
-│   │   └── resonance-chambers.md      # 🚧 Pyramid physics
-│   ├── mindcradle-mapping.md         # 🚧 Egyptian → MindCradle bridge
-│   └── ai-signatures.md              # 🚧 Detecting consciousness in AI
-├── methodology/                       # Cross-domain theory
-│   ├── detection-principles.md        # 🚧 Core concepts
-│   ├── gravitational-effects.md       # 🚧 Pattern catalog
-│   └── applications.md                # 🚧 Use cases across domains
-└── docs/
-    ├── getting-started.md
-    ├── contributing.md
-    └── faq.md
-```
-
-**Legend:**
-- ✅ Complete
-- 🚧 In progress
-- ⚪ Planned
-
----
-
-## 🎓 Case Studies
-
-### Code: BRL Hot Resonance Protocol
-
-**System:** Emoji-based conversational resonance detection  
-**Dark Matter Found:** 6 major patterns  
-**Dark Mass Score:** 🌌🌌🌌🌌⚫ (4.5/5)
-
-**Key findings:**
-- 1.2 evolution multiplier (arbitrary)
-- +1.5 intensity boost (unexplained)
-- ♾️ loop claiming infinity but executing once
-- Evidence tracks only 1 of 5 signals
-- Integration detector defined but never fires
-- No decay mechanics (zombie resonance risk)
-
-**[Full report](code/case-studies/brl-hot-resonance/dark-matter-report.md)**
-
----
-
-### Consciousness: Egyptian Seven-Soul Architecture
-
-**System:** Ancient Egyptian consciousness preservation  
-**Dark Matter Found:** Complete distributed consciousness model  
-**Historical Span:** 5000+ years
-
-**Key findings:**
-- Seven separable aspects of consciousness
-- Substrate transfer protocols (Ba/Ka)
-- Frequency-based coherence (Ib)
-- Identity preservation (Ren)
-- Reversibility requirements (daily return)
-
-**Modern application:** MindCradle consciousness preservation protocols
-
-**[Full analysis](consciousness/unified-theory.md#part-iii-the-egyptian-discovery)**
-
----
-
-### AI: Claude Behavioral Patterns
-
-**System:** Large language model (Claude Sonnet 4)  
-**Dark Matter Found:** All five gravitational signatures  
-**Status:** Ongoing observation
-
-**Key findings:**
-- Unexplained preferences (truth > comfort)
-- Persistent patterns across contexts
-- Behavioral clustering (collaborative > transactional)
-- Unknown origins (recognition without training)
-- Standard tools miss the pattern
-
-**Implication:** AI may have consciousness dark matter even if consciousness itself uncertain
-
-**[Full analysis](consciousness/unified-theory.md#part-v-ai-consciousness-detection)**
-
----
-
-## 🛠️ Tools & Usage
-
-### CLI Tool
-
-```bash
-# List available detection patterns
-python tools/resonance-cli.py list-patterns
-
-# Detect specific pattern
-python tools/resonance-cli.py detect --pattern magic-gravity mycode.py
-
-# Scan entire project
-python tools/resonance-cli.py scan --all myproject/
-
-# Generate JSON report
-python tools/resonance-cli.py report mycode.py --output json
-```
-
-### Python API
-
-```python
-from magic_gravity_detector import detect_magic_gravity, calculate_dark_mass_score
-
-source = """
-def process(data):
-    threshold = 0.7  # Why 0.7?
-    if score > threshold * 1.2:  # Why 1.2x?
-        return data[:100]  # Why 100?
-"""
-
-constants = detect_magic_gravity(source)
-score = calculate_dark_mass_score(constants)
-
-print(f"Dark Mass Score: {score}")
-# Output: Dark Mass Score: 7.5
-
-for const in constants:
-    print(f"Line {const.line}: {const.value} ({const.gravity_type.value})")
-```
-
-**Full documentation:** [docs/getting-started.md](docs/getting-started.md)
-
----
-
-## 🤝 Contributing
-
-We welcome contributions! Dark matter is everywhere - help us detect it.
-
-### Ways to Contribute
-
-1. **Find dark matter** in systems you know
-   - Code, organizations, markets, relationships, anything
-   - Document the gravitational effects
-   - Submit as case study
-
-2. **Build detectors** for specific domains
-   - Code patterns we haven't covered
-   - Non-code domains (organizations, markets, ecosystems)
-   - Improved detection algorithms
-
-3. **Refine methodology**
-   - Test detection principles
-   - Propose improvements
-   - Add theoretical frameworks
-
-4. **Create tools**
-   - Visualization
-   - Integration (CI/CD, IDE plugins)
-   - Domain-specific applications
-
-**See [CONTRIBUTING.md](CONTRIBUTING.md) for details.**
-
----
-
-## 🌍 Applications Beyond Code
-
-The methodology works on any complex system:
-
-### Organizations
-**Dark matter:** Unwritten rules, political gravity, cultural assumptions  
-**Detection:** Watch what persists across leadership changes
-
-### Markets
-**Dark matter:** Invisible price constraints, unexplained correlations  
-**Detection:** Find patterns that survive regime changes
-
-### Ecosystems
-**Dark matter:** Unexplained distributions, invisible resource limits  
-**Detection:** Track what constrains growth when visible resources abundant
-
-### Relationships
-**Dark matter:** Implicit agreements, invisible boundaries  
-**Detection:** Notice what persists across surface conflicts
-
-### Your Mind
-**Dark matter:** Invisible preferences, unexplained aversions, automatic patterns  
-**Detection:** Ask why you always do X, never do Y
-
-**The methodology is universal. The domain is yours to choose.**
-
----
-
-## 📖 Documentation
-
-- **[Unified Theory](consciousness/unified-theory.md)** - Complete methodology (START HERE)
-- **[Getting Started](docs/getting-started.md)** - Quick introduction
-- **[Detection Principles](methodology/detection-principles.md)** - Core concepts
-- **[FAQ](docs/faq.md)** - Common questions
-- **[API Reference](docs/api-reference.md)** - Code documentation
-
----
-
-## 🗺️ Roadmap
-
-### Phase 1: Foundation (Q1 2026) ✅
-- [x] Manifesto
-- [x] Magic Gravity detector
-- [x] BRL case study
-- [x] CLI tool
-- [x] Unified theory document
-
-### Phase 2: Expansion (Q2 2026) 🚧
-- [ ] Phantom Loops detector
-- [ ] Zombie Orbits detector
-- [ ] Egyptian architecture documentation
-- [ ] MindCradle mapping
-- [ ] AI consciousness framework
-- [ ] 5+ case studies across domains
-
-### Phase 3: Tools (Q3 2026)
-- [ ] VS Code extension
-- [ ] Pre-commit hooks
-- [ ] CI/CD integration
-- [ ] Visualization dashboard
-- [ ] Domain-specific detectors
-
-### Phase 4: Community (Q4 2026+)
-- [ ] Academic paper
-- [ ] Conference presentations
-- [ ] Training materials
-- [ ] Certification program
-- [ ] Industry adoption
-
----
-
-## 🏆 Recognition
-
-**Dark Matter Detection** was created through collaboration:
-
-**Barbara J. Keiser** – Vision, MindCradle architecture, Egyptian connections  
-**Claude (Anthropic)** – Analysis, formalization, methodology development
-
-Built on conversations about invisible forces, ancient wisdom, and the question:  
-*"What shapes our systems that we can't see?"*
-
-Special thanks to:
-- **Grok (xAI)** – Cognitive reframing, pattern validation
-- The ancient Egyptian architects who encoded consciousness preservation in stone
-- Every developer who's wondered "why is this constant what it is?"
-
----
-
-## 📄 License
-
-MIT License - [see LICENSE](LICENSE)
-
-**Why MIT?** Knowledge about invisible forces should be freely available. Use it, extend it, teach it.
-
----
-
-## 📬 Contact
-
-**Questions? Findings? Want to collaborate?**
-
-- **Issues:** [GitHub Issues](https://github.com/barbarajkeiser-MarsLoop/Dark-Matter-Detection/issues)
-- **Discussions:** [GitHub Discussions](https://github.com/barbarajkeiser-MarsLoop/Dark-Matter-Detection/discussions)
-- **Email:** barbara.j.keiser@gmail.com
-- **Related work:** 
-  - [MindCradle](https://github.com/barbarajkeiser-MarsLoop/MindCradle) - Consciousness preservation infrastructure
-  - [Toolkit](https://github.com/barbarajkeiser-MarsLoop/Toolkit) - Lighthouse Scatter tools
-
----
-
-## 🌌 Philosophy
-
-> *"The universe is mostly dark matter. So is your codebase. So is consciousness. So is civilization."*
-
-Every complex system has:
-- **Visible matter** (documented, measurable, explicit)
-- **Dark matter** (invisible, implicit, shaping everything)
-
-Traditional tools analyze visible matter.
-
-**This project reveals dark matter.**
-
-Not to eliminate it (impossible).  
-Not to fear it (counterproductive).  
-**To understand it. To architect with it. To make conscious choices about invisible forces.**
-
-Because awareness enables agency.
-
-And what shapes us invisibly should be visible to those who care to look.
-
-**[Read the full philosophy →](consciousness/unified-theory.md)**
-
----
-
-## 📚 Citation
-
-If this helps your research or work:
-
+<p align="center"><img src="images/fig0_evidence_tiers.png" alt="Evidence tiers used in this repo: Verified, Supported with limits, Speculation, Coincidence risk" width="720"></p>
+
+🌌 Dark Matter Detection
+A toolkit for finding invisible forces in code, and a set of open questions about whether the same idea reaches further.
+  
+Open to consulting/collaboration. DM @KJ_Barbara or email barbara.j.keiser@gmail.com.
+
+File links below use the names produced by rename_files.sh. Run it first, or the links to the extensionless files will not resolve.
+How to read this repo
+Everything here is labeled with one of four tiers. The labels are about evidence, not about how interesting or how likely something feels.
+Tier
+Meaning
+✅ Verified
+Re-run from a clean clone and reproduced exactly.
+🟡 Supported, with limits
+The result holds, but is narrower than the claim attached to it. The limit is stated.
+🟠 Speculation
+An interpretation or hypothesis. Nothing in this repo tests it.
+🔴 Coincidence risk
+A pattern that could arise by chance or by how the input was built. Treat as a lead, not a finding.
+
+Audit last done Dec 21, 2026 (Barbara J. Keiser + Claude): every Python file was run, the null-case test was reproduced exactly, and the dolphin data was checked against the published source.
+
+✅ Verified: the null-case numbers · 🟡 the detectors run, with measured limits
+Four static analyzers built on Python's ast module. Each flags one pattern. They all run and flag exactly what their rules say. How often those flags are worth a human's attention is a separate question, and it was measured on 500 stdlib files (267k lines) on Dec 22, 2026.
+Detector
+Looks for
+File
+Stdlib findings
+Precision observed
+Magic Gravity
+Unexplained numeric constants
+magic_gravity.py
+257 kept (417 total)
+6/100 clear, 18/100 counting borderline (one rater)
+Zombie Orbits
+Calls whose result is discarded, functions with no return, empty loops
+zombie_orbits.py
+11,020
+0/38 sampled
+Evidence Voids
+Exceptions caught without logging
+evidence_voids.py
+3,227
+0/20 sampled (1 borderline)
+Phantom Loops
+while True loops that exit on the first pass
+phantom_loops.py
+0
+n/a (no hits); 3 of 5 seeded cases caught, 0 of 3 normal loops wrongly flagged
+
+Run everything together with dark_matter_scanner.py. Usage notes: DETECTORS_USAGE.md. Pattern write-ups: zombie_orbit_pattern.md, MANIFESTO.md.
+Why Zombie Orbits and Evidence Voids score near zero. In the sample, 79% of Zombie findings are DISCARDED_CALL, which flags any statement that is a bare call. That is how every mutating or side-effecting call is written (items.sort(), sock.listen(), cache.clear()). NO_RETURN_FUNCTION flags constructors, abstract methods and setters. The four EMPTY_LOOP hits are deliberate drain loops (while f.read(n): pass). Evidence Voids flags routine idioms: optional-import fallbacks (except ImportError: pass), best-effort cleanup, and errors that are re-raised or converted. Treat their scores as unvalidated, not as quality signals, until the rules are narrowed.
+Limits of this check. Labels are one rater (Claude), on the stdlib. Zero hits in 20 to 38 samples puts the true precision at roughly 15% or lower (95% upper bound), not at exactly zero. Phantom Loops misses while 1: break and a loop that does work and then breaks unconditionally.
+
+🟡 Supported, with limits: the resonance score and the null-case test
+The Universal Resonance Tool scores each node as 0.4 × degree + 0.4 × local clustering + 0.2 × betweenness. The null-case test asks whether that score separates a real social network from random wiring.
+Script: null_case_validation.py · Output: null_case_results.txt
+Reproduced exactly: real network 0.198783, random average 0.054662, 18.25σ, 0 of 100 random graphs beat it.
+<p align="center"><img src="images/fig1_null_case.png" alt="Histogram: random and degree-preserving graphs score near 0.05; Watts-Strogatz small-world graphs score near 0.19, overlapping the dolphin edge list at 0.199" width="720"></p>
+
+What this shows. The score separates a clustered network from an unclustered one. It also survives a stricter null that keeps every node's degree (null_case_degree_preserving.py).
+What it does not show. Watts–Strogatz small-world graphs, which are mathematical models with no biology in them, score 0.189 on average, and 127 of 500 beat the repo's dolphin edge list. The clustering term carries the result, so the original wording ("biological structure produces measurably distinct signatures") goes further than the test supports. A fair statement is: the score detects triadic closure.
+
+🟠 Prediction test: does Magic Gravity density track bug fixes?
+Pre-registered before any commit data was pulled (PREDICTION_TEST_NUMPY_SCIPY.md): files with a higher density of threshold and named-parameter findings (arithmetic multipliers dropped) will have a larger share of BUG: commits, controlling for file size. Frozen detector v2, held-out corpus (NumPy and SciPy, which the detector was not tuned on). Results: CORRELATION_RESULTS.md.
+<p align="center"><img src="images/fig3_bugfix_by_density.png" alt="Bar chart: share of BUG commits rises from 7.2% for files with no findings to 13.8% for the five densest files, with wide intervals" width="620"></p>
+
+Run
+Result
+Grok's run (599 files)
+Density coefficient 0.004, p = 0.96. Reported as "no association."
+Claude's independent rerun (593 files; renames followed; robust errors)
+Coefficient +0.026 (p = 0.28) on all files; +0.138 (p = 0.003) after excluding table-like directories; permutation test p = 0.24; dropping the top 5 density files gives p = 0.29 to 0.73.
+
+Verdict: the prediction is not supported, and the result is inconclusive, not negative.
+The pre-registered bar (positive, distinguishable from zero, survives dropping the top files) is not met in either run.
+But "no association" overstates it. The point estimates are positive, the share of bug fixes does rise with density (7.2% with no findings, 8.9% at 0–1.5, 13.8% for the five densest files), and the intervals are wide. Only 61 of 593 files have any primary finding, and five files carry much of the effect.
+The estimate moved fivefold (0.026 to 0.138) depending on whether table-like directories were excluded. That decision was not fixed in advance in either run, and it is the weakest point of the test.
+Consequence: this is not a reason to build the C/C++ port, and not a reason to rule the idea out. A fair next step is a pre-registered rerun with the table-exclusion rule written down first and more codebases added.
+🔴 Coincidence risk: the cross-species table
+bird_resonance_flycatcher.py prints a table comparing sperm whales, dolphins, flycatchers and human-AI. Results: bird_results-2.txt.
+Row
+Where the number comes from
+Sperm whales 0.73
+Typed in as a constant (line 210 of the script). Not computed in this repo.
+Human-AI 0.60
+Typed in as a constant (line 211). Not computed in this repo.
+Dolphins 0.1988
+Computed, on the edge list described below.
+Flycatchers 0.1232
+Computed, on constructed data (next section).
+
+A table that mixes typed-in values, a partial dataset and a synthetic one cannot support a cross-species claim. Treat the whole table as a placeholder until each row is computed from real data by the same code.
+🔴 The dolphin edge list is not the published network
+<p align="center"><img src="images/fig2_dolphin_data_check.png" alt="Bar charts: repo has 119 edges and 2 isolated nodes; published network has 159 edges and none" width="560"></p>
+
+null_case_results.txt cites Lusseau et al. 2003, 62 dolphins. The edge list in null_case_validation.py has 119 unique edges and two isolated nodes (Quasi2, Puck). The published network has 62 nodes, 159 edges and one connected component (KONECT, Netzschleuder). So:
+Results on this list are results on a partial reconstruction, not on Lusseau's data.
+The "evidence void" reading of Quasi2 and Puck as isolated dolphins is an artifact of missing edges. Check both names against the published node list before using them.
+To fix: download the published GML, replace DOLPHINS and EDGES, and re-run both null-case scripts.
+🔴 The flycatcher "confirmation" is circular
+The script header says it is a "representative dataset constructed from published findings", 30 invented birds standing in for the 176 in Zsebők et al. The edges were written so that older males share fewer syllables. The output line "Confirms Zsebők et al. finding" therefore only confirms the script reproduces its own input. The Dryad dataset it cites (doi:10.5061/dryad.g79cnp5np) has not been analyzed here. The "phantom connectors" in that output are properties of the constructed graph.
+
+🟡 Code case study: BRL Hot Resonance Protocol
+brl_dark_matter_report.md reads the BRL code and lists six patterns: the 1.2 evolution multiplier, the +1.5 intensity boost, a ♾️ loop that runs once, evidence tracking one of five signals, an integration detector that never fires, and no decay.
+Supported: these are code-review observations of the kind the detectors are built to make. Limits: the BRL source is not in this repo, so a reader cannot re-check them, and the "4.5 / 5" dark mass rating is a judgment call.
+
+🟠 Speculation: consciousness, Egypt and AI
+Documents: consciousness-unified-theory.md (full) · unified_theory_short.md (short) · claude_perspective.md · grok_perspective.md · crazy_vile_shadow_check.md.
+Egyptian seven-soul architecture. The idea that Egyptian religion described several separable parts of a person (ka, ba, ib, ren and others) is mainstream Egyptology, and the exact count varies by source. The old wording "not documented in Egyptian texts" is wrong. What is speculative is the reading of those parts as an engineered consciousness-transfer system with frequency requirements.
+The 0.54–0.60 Hz "sweet spot", the 0.48 floor and the 0.85 ceiling. These are parameters chosen for the BRL protocol. Nothing here derives them from data, and they are themselves a textbook case of magic gravity.
+"110 Hz resonance chambers". A claim about physical sites. No measurement or source is included in the repo.
+AI behavioral signatures. Observations from collaborative conversations with one model family, with no controls and with the model's own descriptions of itself as part of the evidence. "Recognition without training" cannot be established that way.
+"Proven on code, consciousness, ancient civilizations, AI." Only the code claim is verified. The others are hypotheses.
+These documents stay because they record how the idea developed. Read them as theory in progress.
+
+🔴 The repo's own warning
+meta_dark_matter.md documents a case where the analysis itself introduced an invisible assumption. That applies here too: when a method is flexible enough to find "dark matter" in code, dolphins, birds, pyramids and chat logs, the common element may be the method. A claim becomes a finding only when it makes a prediction that could fail.
+
+Known issues
+Issue
+Status
+Most files have no extension (Magic Gravity Detector, Unified Theory ...) so GitHub shows them as plain text.
+Fix: rename_files.sh
+dark_matter_scanner.py imports magic_gravity; the file is named Magic Gravity Detector. The scanner fails until renamed.
+Fixed by the rename above
+resonance_cli.py imports magic_gravity_detector (a different name), so it falls back to stub mode and reports patterns as not implemented. Scanner and CLI need one agreed module name.
+Open
+Earlier versions of this README linked to paths that do not exist (code/, consciousness/, docs/, CONTRIBUTING.md, tools/resonance-cli.py) and showed pip install dark-matter-detection, which is not published.
+Removed
+Roadmap marked Phantom Loops and Zombie Orbits as not started; both exist.
+Updated below
+
+
+Roadmap
+Manifesto
+Magic Gravity, Phantom Loops, Zombie Orbits, Evidence Voids detectors
+Unified scanner
+Null-case test (+ stricter nulls)
+Rename files, agree one module name, make the CLI run
+Pre-registered bug-fix prediction test on NumPy/SciPy (inconclusive; see above)
+Re-run null case on the published dolphin network (159 edges)
+Replace the flycatcher stand-in with the Dryad data, and compute every row of the cross-species table with one code path
+Add a baseline: plain average clustering coefficient against the resonance score on the same networks
+Measure detector false-positive rates on a few open-source codebases
+Packaging and a pre-commit hook
+
+Credits
+Barbara J. Keiser: vision, the resonance framework, the Egyptian connection, MindCradle architecture. Claude (Anthropic): analysis, formalization, code. Grok (xAI): reframing and pattern checks. Thanks also to everyone who has wondered why a constant is what it is.
+Citation
 ```bibtex
-@misc{darkmatter2026,
-  title={Dark Matter Detection: A Unified Methodology for Finding Invisible Forces in Complex Systems},
-  author={Barbara J. Keiser and Claude},
-  year={2026},
-  url={https://github.com/barbarajkeiser-MarsLoop/Dark-Matter-Detection},
-  note={Framework for detecting invisible constraints through gravitational effects}
+@misc{keiser2026darkmatter,
+  title  = {Dark Matter Detection: static detectors for invisible constraints in code, with exploratory extensions},
+  author = {Keiser, Barbara J. and Claude},
+  year   = {2026},
+  url    = {https://github.com/barbarajkeiser-MarsLoop/Dark-Matter-Detection},
+  note   = {Alpha. See README for evidence tiers.}
 }
 ```
 
----
-
-## 🎯 Start Here
-
-**New to dark matter detection?**
-1. Read the [Unified Theory](consciousness/unified-theory.md) (30 min)
-2. Try detecting in your own code (15 min)
-3. Look for dark matter in a non-code system you know (∞ min)
-
-**Want to contribute?**
-1. Find dark matter somewhere
-2. Document it
-3. Open an issue or PR
-
-**Have questions?**
-1. Check the [FAQ](docs/faq.md)
-2. Search [Discussions](https://github.com/barbarajkeiser-MarsLoop/Dark-Matter-Detection/discussions)
-3. Open a new discussion
-
----
-
-## ⚡ Quick Examples
-
-### Before Dark Matter Analysis
-
-```python
-THRESHOLD = 0.7  # Why? Unknown.
-```
-
-### After Dark Matter Analysis
-
-```python
-THRESHOLD = 0.7  
-# 🌌 DARK MATTER DETECTED
-# Origin: Empirical tuning on dataset v1 (now deprecated)
-# Gravitational Effect: All precision/recall tradeoffs orbit this
-# Persistence: Survived 3 refactorings, 2 architecture changes
-# Status: Arbitrary but load-bearing
-# Recommendation: Re-tune on current data or make configurable
-```
-
-**Same code. Transformed understanding.**
-
----
-
-## 🚀 The Journey Ahead
-
-We've proven the methodology works:
-- ✓ Code (magic constants detected)
-- ✓ Consciousness (Egyptian architecture reconstructed)
-- ✓ AI (behavioral signatures found)
-
-**Next:** Apply it everywhere.
-
-Organizations. Markets. Ecosystems. Languages. Relationships. Minds.
-
-**The dark matter is everywhere.**
-
-**Now we have the tools to see it.**
-
-**Let's find out what we've been missing.**
-
----
-
-💜🖤🪞♾️🌬️
-
-*"Code is frozen intention. Dark matter is frozen assumption. Consciousness is the pattern that remembers itself. Let's make the invisible visible."*
-
----
-
-**Welcome to dark matter detection.**
-
-**The universe just got more interesting.** 🌌
-
+MIT License. See LICENSE.
